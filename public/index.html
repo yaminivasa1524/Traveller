@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Traveller</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.logo-icon {
+  color: #00c2ff;
+  margin-right: 6px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 15px;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  overflow-x: hidden;
+}
+
+.card-section {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+/* Card Deck */
+.card-deck {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Card Content */
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.card-content button {
+  padding: 10px 25px;
+  border: none;
+  background: #00c2ff;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.card-content button:hover {
+  background: #009ecf;
+}
+.footer {
+  background: #0b1d26;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+/* Footer Boxes */
+.footer-box h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.footer-box h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-box ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-box ul li a:hover {
+  color: #00c2ff;
+}
+
+/* Social Links */
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #00c2ff;
+}
+
+/* MAP SECTION */
+.map-section {
+  margin: 100px auto;
+  text-align: center;
+}
+
+/* MAP TITLE */
+.map-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* MAP CONTAINER */
+.map-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  background: #f4f6f8;
+  margin-bottom: 100px; /* GAP BEFORE FOOTER */
+}
+
+.map-container iframe {
+  width: 90%;
+  max-width: 1200px;
+  height: 100%;
+  border-radius: 20px;
+  border: none;
+}
+
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("C:\\Users\\Durga\\Desktop\\public\\images\\home_image.png") no-repeat center center / cover;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  overflow: hidden;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* HERO CONTENT */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  line-height: 1.1;
+}
+
+/* SEARCH BOX */
+.search-box {
+  display: flex;
+  background: #fff;
+  border-radius: 50px;
+  overflow: hidden;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* SELECT */
+.search-box select {
+  border: none;
+  padding: 15px 20px;
+  font-size: 14px;
+  outline: none;
+  background: transparent;
+}
+
+/* BUTTON */
+.search-box button {
+  border: none;
+  padding: 15px 30px;
+  background: #00c2ff;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #009ecf;
+}
+
+/* POPULAR TEXT */
+.popular {
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .search-box {
+    border-radius: 20px;
+  }
+
+  .search-box select,
+  .search-box button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .hero {
+    height: auto;
+    padding: 120px 5% 60px;
+  }
+
+  .search-box {
+    border-radius: 20px;
+  }
+
+  .footer-container {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    line-height: 1.2;
+  }
+
+  .search-box select,
+  .search-box button {
+    width: 100%;
+  }
+}
+
+
+</style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon">✈</span> Traveller
+    </div>
+
+    <nav>
+  <ul class="nav-links">
+    <li id="home"><a href="#">Home</a></li>
+    <li id="about"><a href="#">About Us</a></li>
+    <li id="contact"><a href="contact.html">Contact Us</a></li>
+    <li id="gallery"><a href="#">Gallery</a></li>
+
+    <!-- Before Login -->
+    <li id="login"><a href="login.html">Login</a></li>
+    <li id="register"><a href="registration.html">Registration</a></li>
+
+    <!-- After Login -->
+    <li id="profile" style="display:none;"><a href="profile.html">Profile</a></li>
+    <li id="logout" style="display:none;">
+      <a href="#" onclick="logout()">Logout</a>
+    </li>
+  </ul>
+</nav>
+
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Make in<br>your journey.</h1>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <select>
+          <option>Location</option>
+          <option>Bali</option>
+          <option>Rome</option>
+          <option>Paris</option>
+        </select>
+
+        <select>
+          <option>Date</option>
+          <option>Today</option>
+          <option>This Week</option>
+        </select>
+
+        <select>
+          <option>People</option>
+          <option>1</option>
+          <option>2</option>
+          <option>4+</option>
+        </select>
+
+        <button>Explore now</button>
+      </div>
+
+      <p class="popular">
+        Popular Place: Bali, Istanbul, Rome, Paris.
+      </p>
+    </div>
+  </section>
+
+<section class="card-section">
+    <br>
+  <h2 style="color:rgb(27, 29, 29);">Popular Destinations</h2>
+
+  <div class="card-deck">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali">
+      <div class="card-content">
+        <h3>Bali</h3>
+        <p>Enjoy tropical beaches and beautiful sunsets.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+      <div class="card-content">
+        <h3>Paris</h3>
+        <p>Discover the city of love and iconic landmarks.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da" alt="Rome">
+      <div class="card-content">
+        <h3>Rome</h3>
+        <p>Experience ancient history and culture.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="card-section">
+
+  <div class="card-deck">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali">
+      <div class="card-content">
+        <h3>Bali</h3>
+        <p>Enjoy tropical beaches and beautiful sunsets.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+      <div class="card-content">
+        <h3>Paris</h3>
+        <p>Discover the city of love and iconic landmarks.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da" alt="Rome">
+      <div class="card-content">
+        <h3>Rome</h3>
+        <p>Experience ancient history and culture.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section></section>
+<section class="map-section">
+  <h2 class="map-title">Our Popular Travel Location</h2>
+
+  <div class="map-container">
+    <iframe
+      src="https://maps.google.com/maps?q=paris&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-box">
+      <h3>Traveller</h3>
+      <p>
+        Explore the world with us. Discover beautiful destinations,
+        unforgettable experiences, and amazing journeys.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Packages</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Destinations -->
+    <div class="footer-box">
+      <h4>Top Destinations</h4>
+      <ul>
+        <li>Bali</li>
+        <li>Paris</li>
+        <li>Rome</li>
+        <li>Istanbul</li>
+        <li>Dubai</li>
+      </ul>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-box">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+  </div>
+<div id="qrcode" style="display:flex;justify-content:center;margin-top:30px;"></div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2025 Traveller. All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), {
+text: "http://192.168.0.6:3000",
+    width: 180,
+    height: 180
+  });
+</script>
+
+<script>
+  const isLoggedIn = localStorage.getItem("isLoggedIn");
+
+  if (isLoggedIn === "true") {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("register").style.display = "none";
+
+    document.getElementById("profile").style.display = "block";
+    document.getElementById("logout").style.display = "block";
+  }
+
+  function logout() {
+    localStorage.clear();
+    window.location.href = "login.html";
+  }
+</script>
+
+
+<script>
+  function logout() {
+    // Clear login data
+    localStorage.removeItem("isLoggedIn");
+    localStorage.removeItem("username");
+
+    // Optional message
+    alert("Logged out successfully");
+
+    // Redirect to login page
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>

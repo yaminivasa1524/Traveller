@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Registration</title>
+
+  <style>
+    * {
+     box-sizing: border-box; 
+    
+    }
+
+    body {
+      background: #fbfdf9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #04e0f4;
+    }
+
+    /* Header Section */
+    .header {
+      background: #04f9f9;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    .header h1 span {
+      font-weight: 300;
+      font-style: italic;
+      font-size: 28px;
+    }
+
+    /* Destination Cards */
+    .destinations {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 25px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      position: relative;
+      width: 150px;
+      margin: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .card span {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgb(252, 252, 110);
+      color: rgb(224, 77, 77);
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* Form Section */
+    .form {
+      padding: 30px;
+    }
+
+    .form h3 {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #0c0c0e;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .row {
+      display: flex;
+      gap: 15px;
+    }
+
+    .row input,
+    .row select {
+      flex: 1;
+    }
+
+    @media (max-width: 600px) {
+      .row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>TRAVEL <span>the world</span></h1>
+
+      <div class="destinations">
+        <div class="card">
+          <img src="C:\Users\manikanta\OneDrive\Desktop\france.webp" alt="France">
+          <span>France</span>
+        </div>
+
+        <div class="card">
+          <img src="C:\Users\manikanta\OneDrive\Desktop\london.webp" alt="London">
+          <span>London</span>
+        </div>
+
+        <div class="card">
+          <img src="C:\Users\manikanta\OneDrive\Desktop\italy.webp" alt="Italy">
+          <span>Italy</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Registration Form -->
+    <form class="form">
+
+      <h3>Traveler Name</h3>
+
+      <div class="row">
+        <input type="text" placeholder="First">
+        <input type="text" placeholder="Last">
+      </div>
+
+      <label>Birth Date</label>
+      <input type="date">
+
+      <div class="row">
+        <input type="email" placeholder="Email">
+        <input type="phone number" placeholder="phone number">
+      </div>
+
+      <label>Address</label>
+      <input type="text" placeholder="Street Address">
+      <input type="text" placeholder="Street Address Line 2">
+
+      <div class="row">
+        <input type="text" placeholder="City">
+        <input type="text" placeholder="Region">
+      </div>
+
+      <div class="row">
+        <input type="text" placeholder="Postal / Zip Code">
+        <input type="submit" placeholder="submit">
+        <select>
+          <option>Country</option>
+          <option>France</option>
+          <option>United Kingdom</option>
+          <option>Italy</option>
+          <option>India</option>
+          <option>Japan</option>
+          <option>Germany</option>
+          <option>Canada</option>
+          <option>Colombia</option>
+          <option>Egypt</option>
+          <option>Australia</option>
+        </select>
+      </div>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
